@@ -26,6 +26,7 @@ trader-sentiment-analysis/
 
 
 ⚙️ Setup & How to Run
+
 1️⃣ Clone Repository
 git clone <your-repo-link>
 cd trader-sentiment-analysis
