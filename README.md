@@ -22,6 +22,9 @@ trader-sentiment-analysis/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
+
+
+
 ⚙️ Setup & How to Run
 1️⃣ Clone Repository
 git clone <your-repo-link>
