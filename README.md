@@ -1,10 +1,12 @@
 📊 Trader Performance vs Market Sentiment
 
-📌 Objective
-
 This project analyzes how Bitcoin market sentiment (Fear/Greed Index) influences trader behavior and performance on Hyperliquid.
 
-The goal is to identify behavioral shifts across sentiment regimes and propose actionable trading strategies.
+The objective is to:
+Quantify performance differences across sentiment regimes
+Identify behavioral shifts in trading activity
+Segment traders based on activity patterns
+Propose actionable sentiment-aware trading strategies
 
 📂 Repository Structure
 trader-sentiment-analysis/
